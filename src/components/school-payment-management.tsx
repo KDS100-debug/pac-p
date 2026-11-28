@@ -12,7 +12,6 @@ import {
   Clock3,
   CreditCard,
   Download,
-  FileCheck2,
   FileText,
   IndianRupee,
   Receipt,
@@ -21,7 +20,6 @@ import {
   ShieldCheck,
   Smartphone,
   Users,
-  WalletCards,
   XCircle,
 } from "lucide-react";
 import {
@@ -214,7 +212,7 @@ function PaymentSubmission() {
   return (
     <div className="space-y-4">
       <div className="rounded-lg border border-blue-200 bg-blue-50 p-4 text-sm leading-6 text-blue-950">
-        A submission must be linked to the signed-in student's identity, assigned school, and a valid invoice. This form is disabled until those relationships and server-side checks exist.
+        A submission must be linked to the signed-in student&apos;s identity, assigned school, and a valid invoice. This form is disabled until those relationships and server-side checks exist.
       </div>
       <fieldset disabled className="grid gap-4 rounded-xl border border-slate-200 bg-white p-5 sm:grid-cols-2 xl:grid-cols-3">
         <label className="text-sm font-medium text-slate-700">Student ID<input required className="mt-1 h-10 w-full rounded-lg border border-slate-300 px-3 text-sm disabled:bg-slate-100" placeholder="Linked from authorized account" /></label>

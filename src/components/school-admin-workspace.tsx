@@ -3,6 +3,7 @@ import { Info } from "lucide-react";
 import { SchoolAdminDashboard } from "@/components/school-admin-dashboard";
 import { SchoolFeeManagement } from "@/components/school-fee-management";
 import { SchoolPaymentManagement } from "@/components/school-payment-management";
+import { SchoolExaminationManagement } from "@/components/school-examination-management";
 
 const schools = {
   bokakhat: { name: "Bokakhat Jatiya Bidyalaya", logo: "/images/SCHOOLS/s1l.png" },
@@ -93,18 +94,6 @@ function AdmissionsSection() {
   );
 }
 
-function ExaminationsSection() {
-  return (
-    <div className="space-y-4">
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-        {["First Unit Test", "Half Yearly", "Second Unit Test", "Annual Examination"].map((exam) => <article key={exam} className="rounded-xl border border-slate-200 bg-white p-4"><h2 className="font-semibold text-slate-800">{exam}</h2><p className="mt-2 text-sm text-slate-500">Schedule and marks entry unavailable</p></article>)}
-      </div>
-      {emptyRecords}
-      <p className="text-xs text-slate-500">Examination weightages, grading rules, and missing-mark policies must come from the approved configuration.</p>
-    </div>
-  );
-}
-
 function MarksheetsSection() {
   return (
     <div className="space-y-4">
@@ -151,7 +140,7 @@ export function SchoolAdminWorkspace({ schoolId, section }: { schoolId: string; 
     : section === "admissions" ? <AdmissionsSection />
     : section === "fees" ? <SchoolFeeManagement />
     : section === "payments" ? <SchoolPaymentManagement />
-    : section === "examinations" ? <ExaminationsSection />
+    : section === "examinations" ? <SchoolExaminationManagement />
     : section === "marksheets" ? <MarksheetsSection />
     : <SimpleRecordsSection section={section} />;
 
